@@ -52,10 +52,11 @@ svg.icon{width:36px;height:36px;fill:none;stroke:currentColor;stroke-width:1.75;
 `;
 
 // Product icons from each repository's assets/icon.svg, labelled with the repository name in lowercase
-// (Fio, 18/11/2026; agybird is not promoted).
+// (Fio, 18/11/2026), in catalog order; agybird is promoted again (Fio, 28/11/2026).
 const PRODUCTS = [
   ["vibebiz", '<path d="M36 16 V100" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round"/><path d="M36 74 A28 28 0 1 1 64 102 H36" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M84 94 L104 112" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><circle cx="64" cy="74" r="6" fill="currentColor"/>'],
   ["vibecode", '<path d="M30 36 L10 64 L30 92 M98 36 L118 64 L98 92" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="36" y="54" width="20" height="20" rx="4" fill="currentColor"/><path d="M72 64 H92" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>'],
+  ["agybird", '<circle cx="49" cy="76" r="22" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M71 98 V54 Q71 30 91 30 Q99 30 103 36 L115 44 L101 50" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 70 L13 60" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="87" cy="44" r="5" fill="currentColor"/>'],
   ["vietnamizer", '<path d="M47 28 Q64 45 81 28" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><ellipse cx="61" cy="75" rx="23" ry="25" fill="none" stroke="currentColor" stroke-width="10"/><path d="M84 50 V100" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>'],
   ["markmap-skills", '<circle cx="40" cy="64" r="11" fill="none" stroke="currentColor" stroke-width="9"/><path d="M51 64 C72 64 72 34 100 34 M51 64 H100 M51 64 C72 64 72 94 100 94" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>'],
 ];
@@ -69,7 +70,7 @@ function banner(theme) {
   const CX = 1010, CY = 214, R = 150;
   const at = (deg) => [CX + R * Math.cos((deg * Math.PI) / 180), CY + R * Math.sin((deg * Math.PI) / 180)];
   const products = PRODUCTS.map(([name, svg], i) => {
-    const [x, y] = at([180, -128, -52, 0][i]);
+    const [x, y] = at([180, -135, -90, -45, 0][i]);
     return `<div class="prod" style="left:${x}px;top:${y}px"><div class="orb"><svg viewBox="0 0 128 128">${svg}</svg></div><span>${esc(name)}</span></div>`;
   }).join("");
   const ring = (r) => `<div class="ring" style="left:${CX - r}px;top:${CY - r}px;width:${2 * r}px;height:${2 * r}px"></div>`;

@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-11-18",
+  "as_of": "2026-11-28",
   "window": {
-    "start": "2026-07-26",
+    "start": "2026-08-02",
     "weeks": 17,
     "timezone": "UTC"
   },
@@ -16,11 +16,8 @@
     "vietnamizer"
   ],
   "commits": {
-    "total": 3092,
+    "total": 3688,
     "days": {
-      "2026-07-29": 7,
-      "2026-07-30": 7,
-      "2026-08-01": 15,
       "2026-08-02": 1,
       "2026-08-03": 16,
       "2026-08-23": 7,
@@ -60,28 +57,45 @@
       "2026-11-14": 261,
       "2026-11-15": 184,
       "2026-11-16": 88,
-      "2026-11-17": 252,
-      "2026-11-18": 22
+      "2026-11-17": 255,
+      "2026-11-18": 153,
+      "2026-11-19": 110,
+      "2026-11-21": 22,
+      "2026-11-23": 114,
+      "2026-11-24": 15,
+      "2026-11-25": 13,
+      "2026-11-26": 96,
+      "2026-11-27": 87,
+      "2026-11-28": 34
     }
   },
-  "releases": 63,
+  "releases": 71,
   "plugins": [
     {
       "name": "vibebiz",
       "repo": "vibebiz",
       "description": "A product owner for founders and business leaders: turns a vague idea for a system, an AI use or an automation into a clear, challenged, measurable PRD.",
       "release": {
-        "tag": "v0.1.8",
-        "published_at": "2026-11-18"
+        "tag": "v0.1.9",
+        "published_at": "2026-11-26"
       }
     },
     {
       "name": "finolabs-vibecode",
       "repo": "vibecode",
-      "description": "24 skills and 3 agents (reviewer, security-reviewer, navigator) for review routing, verification, setup, run hygiene and quota on demand.",
+      "description": "25 skills and 3 agents (reviewer, security-reviewer, navigator) for review routing, verification, setup, run hygiene and quota on demand.",
       "release": {
-        "tag": "v0.3.2",
-        "published_at": "2026-11-17"
+        "tag": "v0.3.4",
+        "published_at": "2026-11-27"
+      }
+    },
+    {
+      "name": "agybird",
+      "repo": "agybird",
+      "description": "Delegate code work, image generation or editing, and general tasks to the official Google Antigravity CLI through an existing Gemini subscription.",
+      "release": {
+        "tag": "v0.4.8",
+        "published_at": "2026-11-28"
       }
     },
     {
@@ -89,8 +103,8 @@
       "repo": "vietnamizer",
       "description": "Viết và biên tập tiếng Việt tự nhiên hơn, giữ ý, dữ kiện, code và giọng người viết; hỏi “Vietnamizer làm được gì?” để xem tính năng và thiết lập giọng.",
       "release": {
-        "tag": "v0.16.2",
-        "published_at": "2026-11-15"
+        "tag": "v0.16.4",
+        "published_at": "2026-11-27"
       }
     },
     {
