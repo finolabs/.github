@@ -83,7 +83,7 @@
     {
       "name": "finolabs-vibecode",
       "repo": "vibecode",
-      "description": "25 skills and 3 agents (reviewer, security-reviewer, navigator) for review routing, verification, setup, run hygiene and quota on demand.",
+      "description": "26 skills and 3 agents (reviewer, security-reviewer, navigator) for review routing, verification, setup, run hygiene and quota on demand.",
       "release": {
         "tag": "v0.3.4",
         "published_at": "2026-11-27"
